@@ -87,7 +87,7 @@ $context''';
 
   // ─── Simple ask (no RAG) ─────────────────────────────────────────────────
   Future<String> ask(String question) async {
-    if (AppConstants.geminiApiKey == 'AIzaSyDoDKo3TKEhDsFJKdsG1EJHDfg84ddYA8M') {
+    if (AppConstants.geminiApiKey == 'YOUR GEMINI API KEY') {
       return _getMockResponse(question);
     }
 
