@@ -1,0 +1,70 @@
+name: newsai_app
+description: AI-powered geopolitical news app with RAG, maps, and markets.
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP & Networking
+  http: ^1.2.1
+
+  # State Management
+  provider: ^6.1.2
+
+  # Maps
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+
+  # UI & Icons
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  fl_chart: ^0.68.0
+
+  # Storage & Offline
+  shared_preferences: ^2.2.3
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # Webview
+  webview_flutter: ^4.8.0
+
+  # Push Notifications
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+  # Utilities
+  intl: ^0.19.0
+  timeago: ^3.6.1
+  url_launcher: ^6.3.0
+  share_plus: ^9.0.0
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/geojson/
+  fonts:
+    - family: SpaceMono
+      fonts:
+        - asset: assets/fonts/SpaceMono-Regular.ttf
+        - asset: assets/fonts/SpaceMono-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/SpaceMono-Italic.ttf
+          style: italic
+        - asset: assets/fonts/SpaceMono-BoldItalic.ttf
+          weight: 700
+          style: italic
