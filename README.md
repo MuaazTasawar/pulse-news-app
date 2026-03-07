@@ -310,7 +310,7 @@ static const String finnhubApiKey = 'YOUR_FINNHUB_API_KEY';
 
 **1. Clone or download the project**
 ```bash
-git clone https://github.com/yourname/newsai_app.git
+git clone https://github.com/MuaazTasawar/pulse-news-app.git
 cd newsai_app
 ```
 
